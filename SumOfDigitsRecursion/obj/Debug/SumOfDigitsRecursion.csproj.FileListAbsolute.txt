@@ -1,0 +1,7 @@
+C:\Users\aisha_ppxjc2l\source\repos\SumOfDigitsRecursion\bin\Debug\SumOfDigitsRecursion.exe.config
+C:\Users\aisha_ppxjc2l\source\repos\SumOfDigitsRecursion\bin\Debug\SumOfDigitsRecursion.exe
+C:\Users\aisha_ppxjc2l\source\repos\SumOfDigitsRecursion\bin\Debug\SumOfDigitsRecursion.pdb
+C:\Users\aisha_ppxjc2l\source\repos\SumOfDigitsRecursion\obj\Debug\SumOfDigitsRecursion.csproj.AssemblyReference.cache
+C:\Users\aisha_ppxjc2l\source\repos\SumOfDigitsRecursion\obj\Debug\SumOfDigitsRecursion.csproj.CoreCompileInputs.cache
+C:\Users\aisha_ppxjc2l\source\repos\SumOfDigitsRecursion\obj\Debug\SumOfDigitsRecursion.exe
+C:\Users\aisha_ppxjc2l\source\repos\SumOfDigitsRecursion\obj\Debug\SumOfDigitsRecursion.pdb
